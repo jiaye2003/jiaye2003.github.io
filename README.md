@@ -23,7 +23,8 @@ Additional tutorials for working with the Academic Pages template can be found a
 ## Visit counter
 
 The footer displays the site's cumulative page views using
-[Busuanzi](https://busuanzi.ibruce.info/), without an account or API key.
+[Busuanzi (busuanzi.cc)](https://www.busuanzi.cc/doc.php), without an account
+or API key. This is a separate service from the original ibruce.info counter.
 Each tracked page load, including a refresh, adds a view; this is not a count
 of distinct people. Counts start when tracking is enabled and do not recover
 earlier traffic. Direct visits to PDF files are not counted.
