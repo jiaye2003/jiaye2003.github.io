@@ -20,6 +20,26 @@ See more info at https://academicpages.github.io/
 Additional tutorials for working with the Academic Pages template can be found at the following sites:
 - https://jayrobwilliams.com/posts/2020/06/academic-website/
 
+## Visit counter
+
+The footer displays the site's cumulative page views using
+[Busuanzi](https://busuanzi.ibruce.info/), without an account or API key.
+Each tracked page load, including a refresh, adds a view; this is not a count
+of distinct people. Counts start when tracking is enabled and do not recover
+earlier traffic. Direct visits to PDF files are not counted.
+
+Set `visit_counter.enabled` to `false` in `_config.yml` to disable it, or add
+`analytics: false` to a page's front matter to exclude that page. The script
+only runs on the origin configured in `site.url`, so local previews do not
+send visits. Keep that URL current if the site moves to another domain;
+the service associates counts with the domain.
+
+This is an external, best-effort counter: the provider receives the requests
+and their normal network information, including the referrer URL and IP
+address. Script blockers, disabled JavaScript, and service outages can cause
+undercounting. The counter stays hidden until a response arrives; no estimate
+or placeholder zero is presented as real traffic.
+
 ## Writing equations
 
 This site uses kramdown with MathJax. In Markdown, use double dollar signs for

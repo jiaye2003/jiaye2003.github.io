@@ -159,6 +159,9 @@ analytics:
   google:
     tracking_id          :
 
+visit_counter:
+  enabled: true
+
 
 # Reading Files
 include:
